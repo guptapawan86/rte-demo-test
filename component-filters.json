@@ -51,9 +51,7 @@
           "strike"
         ],
         "insert": [
-          "link",
-          "unlink",
-          "table"
+          "image"
         ],
         "editor": [
           "removeformat"
