@@ -49,10 +49,9 @@
       "rte": {
         "toolbar": {
           "format": ["bold", "italic", "underline", "strike"],
-          "insert": ["link", "unlink", "table"],
+          "insert": ["link", "unlink", "table","image"],
           "editor": ["removeformat"],
-          "sections": ["format", "insert", "editor"],
-          "insert": ["image"]
+          "sections": ["format", "insert", "editor"]
         }
       }
     }
